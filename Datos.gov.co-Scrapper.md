@@ -10,4 +10,4 @@ La actividad ha sido realizada de manera individual por Camilo Octavio Baez Ramo
 
 _main.py:_ Scrapper programado para extraer la información del sitio web [www.datos.gov.co](www.datos.gov.co), requiere el driver chromedriver.exe el cual puede ser descargado desde el sitio web [http://chromedriver.chromium.org/](http://chromedriver.chromium.org/) dependiendo de su versión de Google Chrome, esto debido a que para poder extraer los datos generados por Ajax en el sitio se requiere utilizar la librería Selenium la cual necesita de este controlador para funcionar.
 
-_open_data_colombia.csv:_ Dataset generado por el scrapper.
+_open_data_colombia pag ##-###.csv:_ Datasets generados por el scrapper en paquetes de pagina ## hasta pagina ###.
