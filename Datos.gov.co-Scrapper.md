@@ -1,9 +1,13 @@
-# Contexto
-La penetración de la tecnología, disminución del nivel de analfabetismo digital y mayor cobertura de Internet en las diferentes poblaciones del país ha ocasionado un aumento en la generación de datos tanto en estidades públicas como privadas. 
+### Descripción
 
-El estado Colombiano dispuso de un sitio donde se publican los diferentes datasets generados por las entidades gubernamentales con el objetivo de que cualquier persona del territorio nacional los utilice de forma libre y sin restricciones para desarrollar aplicaciones o servicios de valor agregado, hacer análisis e investigación, ejercer labores de control o para cualquier tipo de actividad comercial o no comercial. 
+Esta práctica se ha realizado bajo el contexto de la asignatura Tipología y ciclo de vida de los datos, perteneciente al Máster en Ciencia de Datos de la Universitat Oberta de Catalunya. En ella, se aplican técnicas de web scraping mediante el lenguaje de programación Python para extraer así datos de la web www.datos.gov.co y generar un dataset.
 
-Con el objetivo de analizar el nivel de aceptación del proyecto, se realizará rapado web de los datasets publicados en el sitio, así como las variables que faciliten el análisis (sitios geograficos, temas, sector) e identificación de preferencias del dataset como son cantidad de descargas y visualizaciones del mismo.
-# Titulo del proyecto
-Raspado web a repositorio de datos abiertos gubernamental de Colombia para medición del nivel de aceptación del proyecto open data en Colombia
-# Descripción del dataset
+### Miembros del equipo
+
+La actividad ha sido realizada de manera individual por Camilo Octavio Baez Ramos.
+
+### Ficheros del código fuente
+
+_main.py:_ Scrapper programado para extraer la información del sitio web [www.datos.gov.co](www.datos.gov.co), requiere un el driver chromedriver.exe el cual puede ser descargado desde el sitio web [http://chromedriver.chromium.org/](http://chromedriver.chromium.org/) dependiendo de su versión de Google Chrome, esto debido a que para poder extraer los datos generados por Ajax en el sitio se requiere utilizar la librería Selenium la cual necesita el controlador de un navegador.
+_open_data_colombia.csv:_ Dataset generado por el scrapper.
+
